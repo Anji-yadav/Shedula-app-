@@ -1,111 +1,144 @@
- #Shedula-app
-📌 Schedula
-🩺 Overview
+🩺 Schedula — Healthcare Appointment Management Platform
 
-Schedula is a full-stack healthcare scheduling platform designed to streamline doctor–patient appointment management. It enables patients to discover doctors, book appointments, and manage medical records through a structured and intuitive dashboard interface.
+Schedula is a modern healthcare scheduling platform built with Next.js (App Router) and TypeScript.
+It allows patients to discover doctors, book appointments, and manage personal medical data through a structured dashboard interface.
 
-The platform focuses on efficient scheduling workflows, protected authentication, and scalable frontend architecture using Next.js.
+The project is designed with scalable frontend architecture and modular component organization to simulate real-world healthcare workflow systems.
 
-🚀 Key Features
-🔐 Authentication System
+🚀 Features
+🔐 Authentication Flow
 
-User signup & login
+User Signup & Login
 
-OTP verification flow
+OTP verification interface
 
-Protected routes
+Context-based authentication handling
 
-Session-based access control
+Protected dashboard routing
 
-👨‍⚕️ Doctor Management
+👨‍⚕️ Doctor Discovery
 
-Dynamic doctor profile pages
+Dynamic doctor detail pages (/doctors/[id])
 
-Doctor filtering & listing
+Doctor listing and filtering
 
-Detailed doctor information
+Clean card-based UI components
 
-Appointment booking interface
+Structured data handling
 
-📅 Appointment Scheduling
+📅 Appointment Booking
 
-Dedicated booking page
+Dedicated booking interface
 
-Dashboard appointment tracking
+Appointment tracking dashboard
 
-Appointment records page
+Organized medical records page
 
-📊 Dashboard
+📊 User Dashboard
 
-User profile management
+Profile management
 
-Medical records section
+Appointment history
 
-Settings management
+Medical records view
 
-Structured layout with sidebar navigation
+Settings panel
+
+Reusable layout with sidebar navigation
 
 🛠 Tech Stack
-
 Frontend
 
 Next.js (App Router)
 
-TypeScript
-
 React
+
+TypeScript
 
 Context API
 
 Styling
 
-CSS / Global styles
+Global CSS
 
-Package Management
+Component-based styling structure
+
+Tooling
 
 npm
 
-📂 Project Structure
+ESLint
+
+Git
+📁 Project Architecture
 src/
- ├── app/
+ ├── app/                # Next.js App Router pages
  │   ├── doctors/
  │   ├── dashboard/
- │   ├── login/
- │   ├── signup/
+ │   ├── appointments/
  │   ├── profile/
- │   └── settings/
+ │   ├── records/
+ │   ├── settings/
+ │   ├── login/
+ │   └── signup/
  │
- ├── components/
+ ├── components/         # Reusable UI and layout components
  │   ├── auth/
  │   ├── doctors/
  │   ├── layout/
  │   └── ui/
  │
- ├── context/
- ├── lib/
- └── types/
+ ├── context/            # Authentication context
+ ├── lib/                # Data utilities
+ ├── types/              # Type definitions
+ └── globals.css
 
-The project follows modular separation of concerns for scalability and maintainability.
+The architecture follows separation of concerns for better maintainability and scalability.
 
-⚙️ Installation
-git clone <repo-url>
+⚙️ Getting Started
+1️⃣ Clone Repository
+git clone https://github.com/Anji-yadav/Shedula-app-.git
 cd schedula
+2️⃣ Install Dependencies
 npm install
+3️⃣ Run Development Server
 npm run dev
 
-Application runs on:
+Open:
 
 http://localhost:3000
-📌 Future Improvements
+📌 Current Status
 
-Backend integration with Node.js / Express
+This version focuses primarily on frontend architecture and workflow simulation.
+
+Planned upgrades include:
+
+Backend integration (Node.js / Express or Next API Routes)
 
 Database integration (MongoDB / PostgreSQL)
 
+JWT-based authentication
+
 Role-based access (Doctor / Patient / Admin)
 
-Real-time booking validation
+Real-time appointment conflict validation
 
-Payment gateway integration
+Payment integration
 
-Deployment to production (Vercel + backend hosting)
+Production deployment (Vercel + backend host)
+
+🎯 Purpose of the Project
+
+Schedula was built to demonstrate:
+
+Scalable frontend architecture using Next.js App Router
+
+Clean modular component design
+
+Type-safe development using TypeScript
+
+Real-world workflow modeling for healthcare systems
+
+📄 License
+
+This project is developed for educational and portfolio purposes.
